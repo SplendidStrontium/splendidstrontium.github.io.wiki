@@ -1,0 +1,1 @@
+Let's review basic math terms and ideas before we continue on.
