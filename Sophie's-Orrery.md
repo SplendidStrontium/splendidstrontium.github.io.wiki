@@ -1,5 +1,2 @@
-* [Home]()
-* [Glossary]()
-* [Styles and Conventions]()
-* [Sophie's Orrery]()
-  * [Coordinate Systems]()
+* [Geometry Review]()
+* [Coordinate Systems]()
