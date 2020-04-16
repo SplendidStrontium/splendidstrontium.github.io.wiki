@@ -1,5 +1,5 @@
 * [Home](https://github.com/SplendidStrontium/splendidstrontium.github.io/wiki)
-* [Style and Conventions](https://github.com/SplendidStrontium/splendidstrontium.github.io/wiki/Style-&-Conventions)
+* [Conventions](https://github.com/SplendidStrontium/splendidstrontium.github.io/wiki/Writing-Conventions)
 * [Glossary of Terms](https://github.com/SplendidStrontium/splendidstrontium.github.io/wiki/Glossary-of-Terms)
 * [SB Orrery](https://github.com/SplendidStrontium/splendidstrontium.github.io/wiki/Sophie's-Orrery)
   * [Geometry Review](https://github.com/SplendidStrontium/splendidstrontium.github.io/wiki/Geometry-Review)
