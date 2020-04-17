@@ -37,3 +37,8 @@ I am sure most of you are familiar with the Pythagorean formula, wherein Pythago
 I will leave it as an exercise to the reader to confirm that this can be rearranged to create another formula referred to as the 'distance formula' and is commonly sold as a method of finding the distance between two points in the x,y plane.
 
 ![distance and circle formula radian accordance](https://raw.githubusercontent.com/SplendidStrontium/splendidstrontium.github.io/master/notes/wiki/img/gr2.jpg)
+
+that is constant for all values of t, we must allow for variation in the distance between a given point on the surface and the center of the ellipse.
+
+At this point we must review the properties of ellipses as well as consider their relation to the first of Kepler's laws of planetary motion (1609-1619). Johannes Kepler (1571-1630) was an astronomer, mathematician, and astrologer. He was born and died in German lands, then the Holy Roman Empire. His laws of planetary motion expanded Copernicus' circle-based view to one considering ellipses. His first law of motion states that the orbit of a planet is an ellipse with the Sun at one of two foci.
+ 
