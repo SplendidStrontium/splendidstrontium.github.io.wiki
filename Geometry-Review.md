@@ -25,3 +25,15 @@ Recall that sine and cosine are two basic trigonometric functions; expressions o
 ![review outline sine cosine radians](https://raw.githubusercontent.com/SplendidStrontium/splendidstrontium.github.io/master/notes/wiki/img/gr1.jpg)
 
 a kilometer, but are symbols to represent a ratio. Computers tend to prefer whole numbers and basic iterations may start with zero or one and count upwards through the 'natural numbers'. Degrees divide the circle into sixty parts twice, and may hearken to an ancient affection for the number twelve, which is seen in a classical clock design. Radians, too, are a sort-of-a-clock, where a rotation of pi is equivalent to 180°, or the difference between 12 o'clock and 6 o'clock. An important distinction, however, is that radians conventionally place their 0-value (origin) at the right-horizontal axis. That is to say, radians are a clock that rotates starting at 3 o'clock and moves counter-clockwise through 12, then 9, then 6 o'clock, before finally terminating to start cycling again.
+
+### Pythagorean proof
+
+I am sure most of you are familiar with the Pythagorean formula, wherein Pythagoras showed us a special formula of graph theory -- In a rectangle, the lengths of two adjacent sides form a constant ratio with the distance between the non-adjacent vertices.
+
+    A*A + B*B = C*C
+	Pythagorean theorem
+	                where ABC forms a triangle and C is its longest side
+					
+I will leave it as an exercise to the reader to confirm that this can be rearranged to create another formula referred to as the 'distance formula' and is commonly sold as a method of finding the distance between two points in the x,y plane.
+
+![distance and circle formula radian accordance](https://raw.githubusercontent.com/SplendidStrontium/splendidstrontium.github.io/master/notes/wiki/img/gr2.jpg)
