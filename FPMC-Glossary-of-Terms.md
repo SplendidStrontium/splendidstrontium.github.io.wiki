@@ -1,3 +1,5 @@
+* CONDUIT: An animal spirit indigenous to Earth.
+* EIGEN: Rumored beings of light that live in stars.
 * INFORMED: One who knows about the existence of the Extranatural.
 * MUNDANE: One who is incapable of magical feats.
 * TALENT: Magical ability.
