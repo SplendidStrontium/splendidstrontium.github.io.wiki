@@ -15,5 +15,5 @@
 ### LOCALES OUTSIDE AMERRKA
 
 * YEUROP (Europe): A general place-name for the countries such as France, Germany...
-* MUSKOVY (Russia)
+* MUSKOVY (Russia): Birthplace of Svetlana & Tatanya Oborovsky.
 * GORYEO (Korea): Birthplace of Tzu Prano.
