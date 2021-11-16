@@ -1,7 +1,10 @@
-### LOCATIONS WITHIN NEW YORK CITY
+### LOCATIONS WITHIN NEW YORK CITY AND LONG ISLAND
 
 * STRAUD MANSION (Jamaica Estates): This is the traditional home of Vladislaus Straud and located within the Forgotten Hallow. Currently shelters up to three vampires comfortably, although today it is the home of Straud and his assistant, Mandarc Soo.
+* MAGICADEMY (Astoria): Alternatively known as the Marscapone School of Magic, this spacious home was once a group home and academy for magic. Purchased by Myrtle Marscapone around 1920. Currently houses the vampire George Henry, the mundane Summer Holiday, and the ghost Myrtle Marscapone.
+* MARSCAPONE AUXILIARY APARTMENTS (Astoria): A group of various townhomes owned by the Marscapone family. Currently housing AVAEL, Cedric, Roxanne Schwartz, Bob Pancakes.
 * GOTH MANSION (Douglaston): Currently empty.
+* MARSCAPONE SUMMER HOME (Riverhead): Located somewhere on the mid-north fork is a home purchased mid-century by the Marscapone family. Currently houses Kevin Marscapone.
 
 ### AMERRKAN LOCATIONS OUTSIDE NEW YORK CITY
 
