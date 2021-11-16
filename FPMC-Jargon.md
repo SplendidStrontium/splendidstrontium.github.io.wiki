@@ -5,4 +5,5 @@
 * MUNDANE: One who is incapable of magical feats.
 * ORDINARY: One who is incapable of magical feats.
 * TALENT: Magical ability.
+* VAMPRESS: a female Vampire.
 * WINTRANET: The internal network used by Straud and his allies.
