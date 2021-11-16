@@ -1,1 +1,0 @@
-Here is a list of terms either invented by NANNY-C or judged jargon-y enough to warrant explanation.

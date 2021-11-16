@@ -1,0 +1,3 @@
+* INFORMED: One who knows about the existence of the Extranatural.
+* MUNDANE: One who is incapable of magical feats.
+* TALENT: Magical ability.
