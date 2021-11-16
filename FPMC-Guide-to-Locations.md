@@ -24,5 +24,5 @@
 
 * YEUROP (Europe): A general place-name for the countries such as France, Germany...
 * MUSKOVY (Russia): Birthplace of Svetlana & Tatanya Oborovsky.
-* ZHONG-GUO (China): Birthplace of Myrtle's father.
+* ZHONGGUO (China): Birthplace of Myrtle's father.
 * GORYEO (Korea): Birthplace of Tzu Prano.
