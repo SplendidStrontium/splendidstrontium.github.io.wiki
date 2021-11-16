@@ -4,7 +4,7 @@ Nouns may be capitalized for a variety of reasons. Most of the [FPMC Jargon](htt
 
 ### CHAT-BOXES
 
-Chat-boxes generally indicate conversation over the wIntraNet but are also used with non-wIntraNet characters to denote phone and/or computer-based texting.
+Chat-boxes generally indicate conversation over the wIntraNet but are also used with non-wIntraNet characters to denote phone and/or computer-based texting. In a very limited application, they may indicate telepathic communication.
 
 ### SUBJUNCTIVE MOOD
 
