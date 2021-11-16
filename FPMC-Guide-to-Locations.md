@@ -1,10 +1,14 @@
 ### LOCATIONS WITHIN NEW YORK CITY AND LONG ISLAND
 
 * STRAUD MANSION (Jamaica Estates): This is the traditional home of Vladislaus Straud and located within the Forgotten Hallow. Currently shelters up to three vampires comfortably, although today it is the home of Straud and his assistant, Mandarc Soo.
+* VATORE MANSION (Jamaica Estates): On land purchased from V.Straud by the Elder Vatore. He used the land to grow plasma fruit trees. Currently supporting Caleb Vatore and his distant relative.
 * MAGICADEMY (Astoria): Alternatively known as the Marscapone School of Magic, this spacious home was once a group home and academy for magic. Purchased by Myrtle Marscapone around 1920. Currently houses the vampire George Henry, the mundane Summer Holiday, and the ghost Myrtle Marscapone.
 * MARSCAPONE AUXILIARY APARTMENTS (Astoria): A group of various townhomes owned by the Marscapone family. Currently housing AVAEL, Cedric, Roxanne Schwartz, Bob Pancakes.
 * GOTH MANOR (Douglaston): Currently empty.
 * OLD GOTH ESTATE (?): Ancestral home of Bella's mother. 
+* TANG HOUSE (Williamsburg): Home of Tang family.
+* QUARQ'S PENTHOUSE (Prospect Heights?): Purchased 1990s. Currently housing Quarq, Lilith Vatore.
+* PREEMINENT DOMAIN (East New York?): Abandoned train station currently housing Avaelle Easton, Vanessa Tang.
 * MARSCAPONE SUMMER HOME (Riverhead): Located somewhere on the mid-north fork is a home purchased mid-century by the Marscapone family. Currently houses Kevin Marscapone.
 
 ### AMERRKAN LOCATIONS OUTSIDE NEW YORK CITY
