@@ -13,7 +13,7 @@
 
 ### AMERRKAN LOCATIONS OUTSIDE NEW YORK CITY
 
-* JOISEY (New Jersey): Location of Crimson Tower(?).
+* JOISEY (New Jersey): Location of Crimson Tower(?), Charm Mansion.
 * KONNETTIKUT (Connecticut): Birthplace of AVAEL.
 * UHAIGHA (Ohio River Valley): Birthplace of Cedric.
 * SAINT LOUIE (St. Louis): Home to the Gateway to the Realm of Magic as well as the current home of the Weaslie family.
