@@ -1,6 +1,6 @@
 * [Home](https://github.com/SplendidStrontium/splendidstrontium.github.io/wiki)
 * [Conventions](https://github.com/SplendidStrontium/splendidstrontium.github.io/wiki/Writing-Conventions)
-* [Glossary of Terms](https://github.com/SplendidStrontium/splendidstrontium.github.io/wiki/FPMC-Glossary-of-Terms)
+* [FPMC Glossary of Terms](https://github.com/SplendidStrontium/splendidstrontium.github.io/wiki/FPMC-Glossary-of-Terms)
 * [FPMC Guide to Locations](https://github.com/SplendidStrontium/splendidstrontium.github.io/wiki/FPMC-Guide-to-Locations)
 * [SB Orrery](https://github.com/SplendidStrontium/splendidstrontium.github.io/wiki/Sophie's-Orrery)
   * [Geometry Review](https://github.com/SplendidStrontium/splendidstrontium.github.io/wiki/Geometry-Review)
