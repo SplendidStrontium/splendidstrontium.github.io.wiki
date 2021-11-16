@@ -9,6 +9,7 @@
 
 ### AMERRKAN LOCATIONS OUTSIDE NEW YORK CITY
 
+* JOISEY (New Jersey): Location of Crimson Tower(?).
 * UHAIGHA (Ohio River Valley): Birthplace of Cedric.
 * SAINT LOUIE (St. Louis): Home to the Gateway to the Realm of Magic as well as the current home of the Weaslie family.
 * SULANI (Hawai'i): Home to Tzu Prano, Sebastian Eriksson, Alexander Goth. Tzu runs a doctor's office out of her home.
