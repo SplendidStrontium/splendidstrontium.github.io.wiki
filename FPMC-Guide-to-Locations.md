@@ -5,7 +5,7 @@
 * MAGICADEMY (Astoria): Alternatively known as the Marscapone School of Magic, this spacious home was once a group home and academy for magic. Purchased by Myrtle Marscapone around 1920. Currently houses the vampire George Henry, the mundane Summer Holiday, and the ghost Myrtle Marscapone.
 * MARSCAPONE AUXILIARY APARTMENTS (Astoria): A group of various townhomes owned by the Marscapone family. Currently housing AVAEL, Cedric, Roxanne Schwartz, Bob Pancakes.
 * GOTH MANOR (Douglaston): Currently empty.
-* OLD GOTH ESTATE (?): Ancestral home of Bella's mother. 
+* OLD GOTH ESTATE (somewhere Queens?): Ancestral home of Bella's mother. 
 * TANG HOUSE (Williamsburg): Home of Tang family.
 * QUARQ'S PENTHOUSE (Prospect Heights?): Purchased 1990s. Currently housing Quarq, Lilith Vatore.
 * PREEMINENT DOMAIN (East New York?): Abandoned train station currently housing Avaelle Easton, Vanessa Tang.
