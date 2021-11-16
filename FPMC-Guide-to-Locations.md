@@ -26,3 +26,4 @@
 * MUSKOVY (Russia): Birthplace of Svetlana & Tatanya Oborovsky.
 * ZHONGGUO (China): Birthplace of Myrtle's father.
 * GORYEO (Korea): Birthplace of Tzu Prano.
+* NIHON (Japan): Birthplace of Yuki Behr(?).
