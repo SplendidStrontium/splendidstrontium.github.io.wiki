@@ -2,6 +2,10 @@
 
 Nouns may be capitalized for a variety of reasons. Most of the [FPMC Jargon](https://github.com/SplendidStrontium/splendidstrontium.github.io/wiki/FPMC-Jargon) will be capitalized to distinguish it as a created word. Other times words may be capitalized to provide emphasis; this often differs by character as well as medium.
 
+### CHAT-BOXES
+
+Chat-boxes generally indicate conversation over the wIntraNet but are also used with non-wIntraNet characters to denote phone and/or computer-based texting.
+
 ### SUBJUNCTIVE MOOD
 
 If I were a writer, it would be a hill on which I am willing to die.
