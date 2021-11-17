@@ -27,3 +27,4 @@
 * VAMPRESS: a female Vampire.
 * VISITORS: Rumored alien invaders.
 * WINTRANET: The internal network used by Straud and his allies.
+* YOUNGER: term of endearment for less-experienced Vampires.
