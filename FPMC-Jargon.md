@@ -1,4 +1,6 @@
+* ADDICTION: The need for a Vampire to drink blood.
 * AUTRESS: The author.
+* COMPULSION: The need for a Vampire to drink blood.
 * CONDUIT: An animal spirit indigenous to Earth.
 * DAX: Cedric's nickname for rumored alien invaders.
 * DREAMSPACE: Psuedo-mathematical term for Elysion.
