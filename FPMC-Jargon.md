@@ -1,9 +1,26 @@
+* AUTRESS: The author.
 * CONDUIT: An animal spirit indigenous to Earth.
+* DAX: Cedric's nickname for rumored alien invaders.
+* DREAMSPACE: Psuedo-mathematical term for Elysion.
 * EIGEN: Rumored beings of light that live in stars.
+* ELDER: Honorific given to more experienced Vampires.
+* ELYSION: The world of Dream.
+* EXTRANATURAL: the un-Ordinary, e.g. Vampire, Magic-user.
+* FRIENDS: Rumored alien invaders.
+* GLAMOUR: The ability of a Vampire to charm the Mundane.
+* GREAT WAR: A long-standing conflict, secret, ran parallel to WW-I/WW-II.
+* KIXEN: Cats.
 * IMMORTAL: Those incapable of dying to old age or disease, including, but not limited to, the Vampire.
 * INFORMED: One who knows about the existence of the Extranatural.
+* LATINATE: Latin-based magical incantations.
+* MENTOR: honorific given to Vampires who teach the Younger.
+* MONKIEE: Primates.
 * MUNDANE: One who is incapable of magical feats.
+* N.S.R.: New Socialist Republic, a quasi-governmental international body.
+* OCCUPATION: Refers to Trente Gagarin's takeover of the Charm Mansion.
 * ORDINARY: One who is incapable of magical feats.
+* RITES: Mystical ritual said to bless a deceased soul for entry to Elysion.
 * TALENT: Magical ability.
 * VAMPRESS: a female Vampire.
+* VISITORS: Rumored alien invaders.
 * WINTRANET: The internal network used by Straud and his allies.
