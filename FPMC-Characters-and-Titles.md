@@ -99,6 +99,7 @@
 * QUARQ: Vampire.
 * R: possibly Bronald. Magic-user.
 * RATDEATH: Cedric's pistol.
+* RICHARD: Mundane.
 * RINI (Trente Gagarin): nickname given by old followers.
 * ROXANNE SCHWARTZ: Vampire.
 * ROY O'SHAUGHNESSY: secret identity.
