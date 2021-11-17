@@ -6,8 +6,8 @@
 * MAGICADEMY (Astoria): Alternatively known as the Marscapone School of Magic, this spacious home was once a group home and academy for magic. Purchased by Myrtle Marscapone around 1920. Currently houses the vampire George Henry, the mundane Summer Holiday, and the ghost Myrtle Marscapone.
 * MARSCAPONE AUXILIARY APARTMENTS (Astoria): A group of various townhomes owned by the Marscapone family. Currently housing AVAEL, Cedric, Roxanne Schwartz, Bob Pancakes.
 * BLUE VELVET (Astoria): A bar at least part-owned by Vladislaus Straud, operated as a safe-space for the Vampire & Magic-user.
+* OLD GOTH ESTATE (Steinway): Ancestral home of Bella's mother.
 * GOTH MANOR (Douglaston): Currently empty.
-* OLD GOTH ESTATE (somewhere Queens?): Ancestral home of Bella's mother.
 * RINDLE ROSE (College Point?): Myrtle's retirement home.
 
 ### LOCATIONS IN OTHER NYC BOROUGHS & LONG ISLAND
