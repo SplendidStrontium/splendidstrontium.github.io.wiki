@@ -39,7 +39,7 @@
 * EKSTROM: see Lucia.
 * ELIZA PANCAKES: deceased Vampire.
 * EMBER: see Morgyn.
-* EMMITT: Mundane.
+* EMMITT SKINNER: Mundane.
 * ENDYMION (Trente Gagarin): used esp. by Quarq.
 * ENTERTAINER: Unknown.
 * ERI O'LANNA: Magic-user.
@@ -68,6 +68,7 @@
 * LENARD McCOY: Vampire.
 * LILITH PLEASANT: Mundane.
 * LILITH VATORE: Vampire.
+* LUANNE PLATTER: Mundane.
 * LUCIA EKSTROM: Magic-user.
 * MAKOA KEALOHA: Vampire.
 * MALCOLM LANDGRAAB: Mundane.
@@ -93,6 +94,7 @@
 * PEIYUN TANG: deceased Magic-user.
 * PEGGY HILL: deceased Mundane.
 * PERKINS: see Friday.
+* PLATTER: see Luanne.
 * PLEASANT: last name of Angela, Lilith.
 * POTTER: see Larry.
 * PRINCE OF ELYSION (Vincent Marscapone): Claimed demi-God status of the ancient Vampire.
@@ -112,6 +114,7 @@
 * SIERRA ROSENBERG: Vampire.
 * SILVERSWEATER: see Simeon.
 * SIMEON SILVERSWEATER: deceased Magic-user.
+* SKINNER: see Emmitt.
 * SKITTLES: Kevin's cat.
 * SLIM: nickname for Avaelle used by McCoy.
 * STRAUD: see Vladislaus.
