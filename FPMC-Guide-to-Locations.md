@@ -36,6 +36,7 @@
 
 * YEUROP (Europe): A general place-name for the countries such as France, Germany...
 * MUSKOVY (Russia): Birthplace of Svetlana & Tatanya Oborovsky.
+* BHARAT (India): Birthplace of Kali.
 * ZHONGGUO (China): Birthplace of Myrtle's father.
 * GORYEO (Korea): Birthplace of Tzu Prano.
 * NIHON (Japan): Birthplace of Yuki Behr(?).
