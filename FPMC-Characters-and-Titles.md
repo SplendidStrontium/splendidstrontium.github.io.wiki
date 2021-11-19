@@ -102,12 +102,14 @@
 * RATDEATH: Cedric's pistol.
 * RICHARD: Mundane.
 * RINI (Trente Gagarin): nickname given by old followers.
+* ROSENBERG: see Sierra.
 * ROXANNE SCHWARTZ: Vampire.
 * ROY O'SHAUGHNESSY: secret identity.
 * SCHWARTZ: see Roxanne.
 * SEBASTIAN ERIKSSON: Vampire.
 * SEPAL: last name of Agnes, Cordelia.
 * SERGEANT BOBBIE: Mundane, formerly Bobbie Cummings.
+* SIERRA ROSENBERG: Vampire.
 * SILVERSWEATER: see Simeon.
 * SIMEON SILVERSWEATER: deceased Magic-user.
 * SKITTLES: Kevin's cat.
