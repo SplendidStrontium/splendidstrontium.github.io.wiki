@@ -40,6 +40,7 @@
 * ELIZA PANCAKES: deceased Vampire.
 * EMBER: see Morgyn.
 * EMMITT: Mundane.
+* ENDYMION (Trente Gagarin): used esp. by Quarq.
 * ENTERTAINER: Unknown.
 * ERI O'LANNA: Magic-user.
 * ERIKSSON: see Sebastian.
