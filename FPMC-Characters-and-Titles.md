@@ -1,5 +1,6 @@
 * AGNES SEPAL: deceased Magic-user.
 * ALEXANDER GOTH: Mundane.
+* ANCIENT ONE: possibly Vladislaus Straud.
 * ANGELA PLEASANT: Mundane.
 * AVAEL: The bot formerly known as Avaelle Easton, a cybernetic Vampress.
 * AVAELLE EASTON: former name of AVAEL, currently used by McCoy's unmagic accomplice.
