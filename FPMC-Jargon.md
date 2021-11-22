@@ -12,6 +12,7 @@
 * FRIENDS: Rumored alien invaders.
 * GLAMOUR: The ability of a Vampire to charm the Mundane.
 * GREAT WAR: A long-standing conflict, secret, ran parallel to WW-I/WW-II.
+* GREAT REVEAL: V.Straud's suspicion of an impending reveal of the Vampire.
 * GRYMFORM: The ability of a Vampire to manifest their soul as a spectre.
 * KIXEN: Cats.
 * IMMORTAL: Those incapable of dying to old age or disease, including, but not limited to, the Vampire.
