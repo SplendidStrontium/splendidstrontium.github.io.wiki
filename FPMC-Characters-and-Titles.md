@@ -55,6 +55,7 @@
 * GRANGER: see Hermione.
 * HANK HILL: Mundane.
 * HEADMISTRESS: honorific for Myrtle used esp. by her former students.
+* HENRY: see George.
 * HERMIONE: Magic-user.
 * HILL: last name of Peggy, Hank, Bobby.
 * HOLIDAY: see Summer.
