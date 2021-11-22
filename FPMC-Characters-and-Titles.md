@@ -70,6 +70,7 @@
 * LILITH VATORE: Vampire.
 * LUANNE PLATTER: Mundane.
 * LUCIA EKSTROM: Magic-user.
+* MAHOGANY, MS: unknown.
 * MAKOA KEALOHA: Vampire.
 * MALCOLM LANDGRAAB: Mundane.
 * MANDARC SOO: Vampire.
