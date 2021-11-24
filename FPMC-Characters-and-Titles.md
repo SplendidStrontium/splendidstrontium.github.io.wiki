@@ -1,3 +1,4 @@
+* ACCURSED: nickname for Kevin used by Larry.
 * AGNES SEPAL: deceased Magic-user.
 * ALEXANDER GOTH: Mundane.
 * ANCIENT ONE: possibly Vladislaus Straud.
