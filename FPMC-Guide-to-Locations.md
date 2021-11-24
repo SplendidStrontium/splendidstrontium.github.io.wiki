@@ -3,10 +3,10 @@
 * STRAUD MANSION (Jamaica Estates): This is the traditional home of Vladislaus Straud and located within the Forgotten Hallow. Currently shelters up to three vampires comfortably, although today it is the home of Straud and his assistant, Mandarc Soo.
 * VATORE MANSION (Jamaica Estates): On land purchased from V.Straud by the Elder Vatore. He used the land to grow plasma fruit trees. Currently supporting Caleb Vatore and his distant relative.
 * TOAST & CARAMEL (Jamaica): A bar owned by Vladislaus Straud, operated as a safe-space for the Vampire.
-* MAGICADEMY (Astoria): Alternatively known as the Marscapone School of Magic, this spacious home was once a group home and academy for magic. Purchased by Myrtle Marscapone around 1920. Currently houses the vampire George Henry, the mundane Summer Holiday, and the ghost Myrtle Marscapone.
+* MAGICADEMY (Astoria): Alternatively known as the Marscapone School of Magic, this spacious home was once a group home and academy for magic. Purchased by Myrtle Marscapone around 1920. Currently houses the vampire George Henry, the mundane Summer Holiday, and the ghost Myrtle Marscapone. 101 Church St.
 * MARSCAPONE AUXILIARY APARTMENTS (Astoria): A group of various townhomes owned by the Marscapone family. Currently housing AVAEL, Cedric, Roxanne Schwartz, Bob Pancakes.
 * BLUE VELVET (Astoria): A bar at least part-owned by Vladislaus Straud, operated as a safe-space for the Vampire & Magic-user.
-* OLD GALANTOME ESTATE (Steinway): Ancestral home of Bella's mother.
+* OLD GALANTOME ESTATE (Steinway): Ancestral home of Bella's mother. 37 Ascot.
 * GOTH MANOR (Douglaston): Currently empty.
 * RINDLE ROSE (College Point?): Myrtle's retirement home.
 
