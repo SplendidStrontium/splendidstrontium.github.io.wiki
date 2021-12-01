@@ -13,6 +13,7 @@
 ### LOCATIONS IN OTHER NYC BOROUGHS & LONG ISLAND
  
 * OBOROVSKY FLAT (Upper East Side): Home of Esther, Ophelia Oborovsky.
+* PLEASANT HOUSE (Morningside Heights/Harlem): Home of Angela, Lilith Pleasant.
 * TANG HOUSE (Williamsburg): Home of Tang family.
 * SOO TOWNHOME (Brooklyn?): Home of Myrtle's father; where she grew up.
 * QUARQ'S PENTHOUSE (Prospect Heights?): Purchased 1990s. Currently housing Quarq, Lilith Vatore.
