@@ -48,6 +48,7 @@
 * ERIKSSON: see Sebastian.
 * ESTHER OBOROVSKY: Vampire.
 * FRIDAY PERKINS: Magic-user.
+* GARDENER (Elder Vatore): used esp. by NSR.
 * G.H. (George Henry): used esp. by Myrtle.
 * GEMMA CHARM: Magic-user.
 * GEOFFREY LANDGRAAB: Mundane.
