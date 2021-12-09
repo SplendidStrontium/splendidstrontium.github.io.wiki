@@ -24,6 +24,7 @@
 * N.S.R.: New Socialist Republic, a quasi-governmental international body.
 * OCCUPATION: Refers to Trente Gagarin's takeover of the Charm Mansion.
 * ORDINARY: One who is incapable of magical feats.
+* OUTSIDE: the Mortal Fog of Ignorance.
 * RITES: Mystical ritual said to bless a deceased soul for entry to Elysion.
 * TALENT: Magical ability.
 * TRUTH OF IT ALL: the fact that the Mortal world is laced with vampires, magic-users, and a myriad of secrets.
