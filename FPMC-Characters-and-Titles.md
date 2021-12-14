@@ -1,6 +1,7 @@
 * ACCURSED: nickname for Kevin used by Larry.
 * AGNES SEPAL: deceased Magic-user.
 * ALEXANDER GOTH: Mundane.
+* ALYSON ZHOU: Vampire.
 * ANCIENT ONE: possibly Vladislaus Straud.
 * ANGELA PLEASANT: Mundane.
 * AVAEL: The bot formerly known as Avaelle Easton, a cybernetic Vampress.
@@ -32,6 +33,7 @@
 * CUMMINGS: see Bobbie.
 * DARREL CHARM: Magic-user.
 * DAYWALKER (Cedric): Used esp. by George Henry.
+* DEXTER ZHOU: Vampire.
 * DEXX: Mandarc's dog.
 * DOCTOR: nickname for McCoy.
 * DREAMWALKER (Cedric): used esp. by Myrtle.
@@ -99,6 +101,7 @@
 * PATRA: Mundane.
 * PEIYUN TANG: deceased Magic-user.
 * PEGGY HILL: deceased Mundane.
+* PENELOPE ZHOU: Vampire.
 * PERKINS: see Friday.
 * PLATTER: see Luanne.
 * PLEASANT: last name of Angela, Lilith.
@@ -117,6 +120,7 @@
 * SEBASTIAN ERIKSSON: Vampire.
 * SEPAL: last name of Agnes, Cordelia.
 * SERGEANT BOBBIE: Mundane, formerly Bobbie Cummings.
+* SEVEN OF NINE: also Seven Zhou. Vampire.
 * SIERRA ROSENBERG: Vampire.
 * SILVERSWEATER: see Simeon.
 * SIMEON SILVERSWEATER: deceased Magic-user.
@@ -142,3 +146,4 @@
 * WHITE WITCH: nickname for Myrtle earned during the Great War.
 * YUKI BEHR: Mundane.
 * ZHANGWEI TANG: Magic-user.
+* ZHOU: last name of Dexter, Alyson, Seven, Penelope.
