@@ -26,7 +26,7 @@
 * JOISEY (New Jersey): Location of Crimson Tower(?)
 * KONNETTIKUT (Connecticut)
   - EASTON HOUSE: Birthplace of Avaelle Easton.
-* UHAIGHA (Ohio River Valley): Birthplace of Cedric, Charm Mansion.
+* UHAIGHA (Ohio River Valley): Birthplace of Cedric, location of Charm Mansion.
 * STRIXHAVEN (Indiana?): Home to Maurice Weatherspoon.
 * SAINT LOUIE (St. Louis): Home to the Gateway to the Realm of Magic as well as the current home of the Weaslie family.
 * L'ORLEENS (New Orleans): Birthplace of Bechamel(?).
