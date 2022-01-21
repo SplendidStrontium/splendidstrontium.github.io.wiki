@@ -7,6 +7,7 @@
 * <u>AVAEL</u>: The bot formerly known as Avaelle Easton, a cybernetic Vampress. Currently lives with Cedric in the Marscapone Auxiliary Apts.
 * <u>AVAELLE EASTON</u>: former name of AVAEL, currently used by McCoy's not-so-magic accomplice.
 * <u>BAGLEY</u>: see Camron.
+* <u>BECHAMEL</U>: see Zoe.
 * <u>BEHR</u>: last name of Candy, Yuki.
 * <u>BELLA GOTH</u>: deceased Magic-user. Seems to have died due to disease or cancer.
 * <u>BLOOD MAGE</u>: nickname of Lenard McCoy.
@@ -154,3 +155,4 @@
 * <u>YUKI BEHR</u>: Mundane.
 * <u>ZHANGWEI TANG</u>: Magic-user. Recently dealt with his sister and mother going missing, suspected deceased.
 * <u>ZHOU</u>: last name of Dexter, Alyson, Seven, Penelope.
+* <u>ZOE BECHAMEL</U>: Magic-user. Unbeknownst to her, she has a highly-charged lineage.
