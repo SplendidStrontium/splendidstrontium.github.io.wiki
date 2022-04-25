@@ -117,6 +117,7 @@
 * <u>PROFESSOR</u> (Vladislaus Straud): Used especially by friends of his converts and the Magicademy.
 * <u>QUARQ</u>: Vampire.
 * <u>R</u>: possibly Bronald. Magic-user.
+* <u>RAJ RASOYA</u>: Vampire. Chef and layabout. Charlotte's progeny.
 * <u>RATDEATH</u>: Cedric's pistol.
 * <u>RICHARD</u>: Mundane.
 * <u>RINI</u> (Trente Gagarin): nickname given by old followers.
