@@ -1,13 +1,13 @@
 * <u>ACCURSED</u>: nickname for Kevin used by Larry.
-* <u>ADAM WESTFALL</u>: Magic-user. Apprentice/Adopted Son of Davian.
-* <u>AGNES SEPAL</u>: deceased Magic-user.
+* <u>ADAM WESTFALL</u>: Magic-user. Apprentice/Adopted Son of Davian. First appeared in PIDGE 005: Prodigal.
+* <u>AGNES SEPAL</u>: deceased Magic-user. First appeared in KEVIN 027: Shift Change.
 * <u>ÁINE BAIRD</u>: Vampire. Childer of Bronald Weaslie Sr. First appeared in PIDGE 010: Tantamount.
-* <u>ALEXANDER GOTH</u>: Mundane. His mother and father are deceased and he currently lives in Sulani with the Vampire Sebastian Eriksson and magic-user Tzu Prano.
+* <u>ALEXANDER GOTH</u>: Mundane. His mother and father are deceased and he currently lives in Sulani with the Vampire Sebastian Eriksson and magic-user Tzu Prano. First appeared in GOTH 001: Dark Web.
 * <u>ALICE YEATS</u>: Magic-user. Senior Councilwoman of Order of Hermes. First appeared in PIDGE 006: Esteemed.
 * <u>ALTHIA</u>: Magic-user. Circle of Friends. First mentioned in PIDGE 009: Orion.
-* <u>ALYSON ZHOU</u>: Vampire. The eldest of the three Zhou daughters, she is inclined toward humor and the non-sequitur.
+* <u>ALYSON ZHOU</u>: Vampire. The eldest of the three Zhou daughters, she is inclined toward humor and the non-sequitur. First appeared in CEDRIC 030: Always Welcome.
 * <u>ANCIENT ONE</u>: possibly Vladislaus Straud.
-* <u>ANGELA PLEASANT</u>: Mundane. Ex-girlfriend of Kevin Marscapone, now courting the magic-user Zhangwei Tang.
+* <u>ANGELA PLEASANT</u>: Mundane. Ex-girlfriend of Kevin Marscapone, now courting the magic-user Zhangwei Tang. First appeared in KEVIN 022: Reunion.
 * <u>ASKUWHETEAU</u>: Shifter. Follower of the Thunderbird. First appeared in PIDGE 004: Prophecy.
 * <u>AUTUMN FORTE</u>: assistant to Trelaine. Mundane. First appeared in KEVIN 001: Trick.
 * <u>AVAEL</u>: The bot formerly known as Avaelle Easton, a cybernetic Vampress. Currently lives with Cedric in the Marscapone Auxiliary Apts. First appeared in AVAEL 001: Eleven
@@ -84,7 +84,7 @@
 * <u>GOD-MACHINE</u>: Artificial mind in the Umbra. First mentioned in PIDGE 004: Prophecy.
 * <u>GOTH</u>: last name of Cassandra, Alexander, Mortimer, Bella.
 * <u>GRANGER</u>: see Hermione.
-* <u>GWYDION YANÚLA</u>: Magic-user. First appeared in PIDGE 011: Zenith I.
+* <u>GWYDION YANÚLA</u>: Magic-user. Member of the Society of Aether. First appeared in PIDGE 011: Zenith I.
 * <u>HANK HILL</u>: Mundane. Uncle to Luanne Platter.
 * <u>HAROLD</u>: Magic-user. Circle of Friends. First mentioned in PIDGE 009: Orion.
 * <u>HASSAN TALEB</u>: Tremere Vampire. Sire to Gabrielle. First appeared in PIDGE 002: Instinct.
