@@ -1,15 +1,23 @@
 * <u>ACCURSED</u>: nickname for Kevin used by Larry.
+* <u>ADAM WESTFALL</u>: Magic-user. Apprentice/Adopted Son of Davian.
 * <u>AGNES SEPAL</u>: deceased Magic-user.
+* <u>ÁINE BAIRD</u>: Vampire. Childer of Bronald Weaslie Sr. First appeared in PIDGE 010: Tantamount.
 * <u>ALEXANDER GOTH</u>: Mundane. His mother and father are deceased and he currently lives in Sulani with the Vampire Sebastian Eriksson and magic-user Tzu Prano.
+* <u>ALICE YEATS</u>: Magic-user. Senior Councilwoman of Order of Hermes. First appeared in PIDGE 006: Esteemed.
+* <u>ALTHIA</u>: Magic-user. Circle of Friends. First mentioned in PIDGE 009: Orion.
 * <u>ALYSON ZHOU</u>: Vampire. The eldest of the three Zhou daughters, she is inclined toward humor and the non-sequitur.
 * <u>ANCIENT ONE</u>: possibly Vladislaus Straud.
 * <u>ANGELA PLEASANT</u>: Mundane. Ex-girlfriend of Kevin Marscapone, now courting the magic-user Zhangwei Tang.
+* <u>ASKUWHETEAU</u>: Shifter. Follower of the Thunderbird. First appeared in PIDGE 004: Prophecy.
 * <u>AVAEL</u>: The bot formerly known as Avaelle Easton, a cybernetic Vampress. Currently lives with Cedric in the Marscapone Auxiliary Apts.
 * <u>AVAELLE EASTON</u>: former name of AVAEL, currently used by McCoy's not-so-magic accomplice.
 * <u>BAGLEY</u>: see Camron.
-* <u>BECHAMEL</U>: see Zoe.
+* <u>BAIRD</u>: see Áine.
+* <u>BECHAMEL</u>: see Zoe.
 * <u>BEHR</u>: last name of Candy, Yuki.
 * <u>BELLA GOTH</u>: deceased Magic-user. Seems to have died due to disease or cancer.
+* <u>BENJAMIN</u>: English nickname for Askuwheteau.
+* <u>BLACK</u>: see Lila.
 * <u>BLOOD MAGE</u>: nickname of Lenard McCoy.
 * <u>BOB PANCAKES</u>: Mundane. Has starred in a number of small commercials and TV spots. Lives in Astoria near the Magicademy.
 * <u>BOBBIE CUMMINGS</u>: former Vampire. see Sergeant Bobbie.
@@ -27,21 +35,29 @@
 * <u>CHAIRPERSON</u>: title of the head of the NSR.
 * <u>CHARLOTTE DEADEYE</U>: Vampire. Sister and supposed brains of the Iroquois outfit with her brother, Jude.
 * <u>CHARM</u>: last name of Gemma, Darrel, Minerva.
+* <u>CHIASA CHINOKO</u>: Vampire. First appeared PIDGE 002: Instinct.
+* <u>CHINOKO</u>: see Chiasa.
 * <u>CLEOPATRA</u>: see Patra.
 * <u>CONJURER</u> (Kevin): used esp. by George Henry.
+* <u>COOPER</u>: see Whack Jack.
 * <u>CORDELIA SEPAL</u>: Magic-user.
+* <u>CORNELIA</u>: Spirit. Narrator for On the Origin and Nature of Magick. First appeared in PIDGE 009: Orion.
 * <u>CORONADO</u>: see Dustin.
 * <u>COUNT</u>: title used by Vladislaus Straud.
 * <u>CUMMINGS</u>: see Bobbie.
 * <u>DARREL CHARM</u>: Magic-user.
+* <u>DAVIAN HUGHES</u>: Magic-user, old friend of Vladislaus Straud. First appeared in PIDGE 001: Anniversary.
 * <u>DAYWALKER</u> (Cedric): Used esp. by George Henry.
+* <u>D'AVALON</u>: see Egbert.
 * <u>DEXTER ZHOU</u>: Vampire. Father of the Zhou family, attacked by feral vampires in the 90s, now stumbling through initiation.
 * <u>DEXX</u>: Mandarc's dog.
 * <u>DOCTOR</u>: nickname for McCoy.
 * <u>DREAMWALKER</u> (Cedric): used esp. by Myrtle.
+* <u>DUATBA</u>: see Miriam.
 * <u>DUSTIN CORONADO</u>: deceased Vampire.
 * <u>EASTON</u>: see Avaelle.
 * <u>EDWARD</u>: Roxanne's dog.
+* <u>EGBERT D'AVALON</u>: Magic-user. Assistant to the Council at the Order of Hermes. First appeared in PIDGE 006: Esteemed.
 * <u>EKSTROM</u>: see Lucia.
 * <u>ELIZA PANCAKES</u>: deceased Vampire. Wife of Bob Pancakes. Had a penchant for guns and cursing.
 * <u>EMBER</u>: see Morgyn.
@@ -51,25 +67,38 @@
 * <u>ERI O'LANNA</u>: Magic-user. Associate of Trente Gagarin. Capable of unpredictable magicks.
 * <u>ERIKSSON</u>: see Sebastian.
 * <u>ESTHER OBOROVSKY</u>: Vampire. Maurice Weatherspoon's ex-wife. Caught in the half-Dream.
-* <u>ETHAN SCHAAL</U>: Magic-user. Ophelia Oborovsky's ex-husband.
+* <u>ETHAN SCHAAL</u>: Magic-user. Ophelia Oborovsky's ex-husband.
+* <u>EXILE</u>: nickname for V. Straud.
+* <u>FRANKIE</u>: Thinblood Vampire. Works as a valet at the B.V. First appeared in PIDGE 002: Instinct.
 * <u>FRIDAY PERKINS</u>: Magic-user. Mandarc's ex-girlfriend now shacked up with Bronald Weaslie.
+* <u>FULTON</u>: see Gertrude.
+* <u>GABRIELLE DE ROHAN</u>: Tremere Vampire. Ex-lover of Davian.
 * <u>GAGARIN</u>: see Trente.
 * <u>GARDENER</u> (Elder Vatore): used esp. by NSR.
 * <u>G.H.</u> (George Henry): used esp. by Myrtle.
 * <u>GEMMA CHARM</u>: Magic-user. Sent to the Landgraabs to provide protection.
 * <u>GEOFFREY LANDGRAAB</u>: Mundane.
 * <u>GEORGE HENRY</u>: Vampire. Long-time servant to Vincent Marscapone.
+* <u>GERTRUDE FULTON</u>: Werewolf. Deceased. First appeared in STRAUD 028: Patriot.
+* <u>GOD-MACHINE</u>: Artificial mind in the Umbra. First mentioned in PIDGE 004: Prophecy.
 * <u>GOTH</u>: last name of Cassandra, Alexander, Mortimer, Bella.
 * <u>GRANGER</u>: see Hermione.
+* <u>GWYDION YANÚLA</u>: Magic-user. First appeared in PIDGE 011: Zenith I.
 * <u>HANK HILL</u>: Mundane. Uncle to Luanne Platter.
+* <u>HAROLD</u>: Magic-user. Circle of Friends. First mentioned in PIDGE 009: Orion.
+* <u>HASSAN TALEB</u>: Tremere Vampire. Sire to Gabrielle. First appeared in PIDGE 002: Instinct.
 * <u>HEADMISTRESS</u>: honorific for Myrtle used esp. by her former students.
 * <u>HENRY</u>: see George.
 * <u>HERMIONE</u>: Magic-user.
 * <u>HILL</u>: last name of Peggy, Hank, Bobby.
 * <u>HOLIDAY</u>: see Summer.
+* <u>HUA</u>: see Jia.
+* <u>HUGHES</u>: last name of Davian.
 * <u>IROQUOIS, OF</U>: origin tribe for Charlotte, Jude.
 * <u>ISLANDER</u>: nickname for Makoa.
 * <u>IVETTE CAMPBELL</u>: Mundane. Writes letters with her old friend, Roxanne Schwartz.
+* <u>JACK</u>: see Whack Jack.
+* <u>JIA HUA</u>: Vampire rescued from diablerie by L. Black et al. First appeared in PIDGE 010: Tantamount.
 * <u>JUDE OF IROQUOIS</u>: Vampire. Merry and outgoing half of the Iroquois siblings with Charlotte.
 * <u>JUNIOR</u> (Trente Gagarin): nickname given by her mother.
 * <u>KEALOHA</u>: see Makoa.
@@ -78,8 +107,10 @@
 * <u>LANDGRAAB</u>: last name of Geoffrey, Nancy, Malcolm.
 * <u>LARRY POTTER</u>: Magic-user. Largely employed as a ghostbuster.
 * <u>LENARD McCOY</u>: Vampire. Old rival of Vladislaus Straud.
+* <u>LILA BLACK</u>: Magic-user. Apprentice to Davian. First appeared in PIDGE 009: Orion.
 * <u>LILITH PLEASANT</u>: Mundane. Dedicated follower of Trente and the N.S.R.
 * <u>LILITH VATORE</u>: Vampire. Lover of Quarq aiming to learn how to seduce mortals.
+* <u>LINDSAY</u>: Lasombra Vampire. First appeared in PIDGE 008: Tacky.
 * <u>LUANNE PLATTER</u>: Mundane. Girlfriend to Bob Pancakes.
 * <u>LUCIA EKSTROM</u>: Magic-user. Displaced noble, runaway from home.
 * <u>MAHOGANY, MS</u>: unknown.
@@ -87,28 +118,37 @@
 * <u>MALCOLM LANDGRAAB</u>: Mundane.
 * <u>MANDARC SOO</u>: Vampire.
 * <u>MARSCAPONE</u>: last name of Vincent, Kevin, Myrtle.
+* <u>MARTEL</u>: see Mikael.
+* <u>MATILDA</u>: bartender at the B.V. First appeared PIDGE 002: Instinct.
 * <u>MATRON</u>: nickname for Myrtle used esp. by allies of Straud.
 * <u>MAURICE WEATHERSPOON</u>: Magic-user. Often a private operative.
 * <u>McCOY</u>: see Lenard, also Wendy.
 * <u>MEIFENG</u>: former name of Vanessa.
+* <u>MIKAEL MARTEL</u>: Magic-user. First appeared in PIDGE 008: Tacky.
 * <u>MINERVA CHARM</u>: deceased Magic-user. Soldier-friend to Myrtle Marscapone.
 * <u>MINI-MOON</u>: nickname for Trente Gagarin used esp. by her associates.
+* <u>MIRIAM DUATBA</u>: Salubri Vampire. 
 * <u>MISSUS</u>: nickname for Myrtle used esp. by allies of Straud.
 * <u>MOON MAGUS</u>: title for Eri O'Lanna.
 * <u>MOON PRIESTESS</u>: honorific for Trente Gagarin used esp. by Caleb.
 * <u>MORGYN EMBER</u>: deceased Magic-user.
+* <u>MORRISON</u>: see Tyler.
 * <u>MORTIMER GOTH</u>: deceased Vampire.
 * <u>MYRTLE MARSCAPONE</u>: Magic-user. Founded the Marscapone School of Magic and took in a number of orphans without any other way to learn to practice magic.
 * <u>NANCY LANDGRAAB</u>: Mundane.
+* <u>NIXKAMICH</u>: Grandfather. Nickname for V. Straud from Askuwheteau.
+* <u>NOAH COOPER</u>: see Whack Jack.
 * <u>O'SHAUGHNESSY</u>: see Roy.
 * <u>OBOROVSKY</u>: last name of Svetlana, Tatanya, Esther, Ophelia.
 * <u>OPHELIA OBOROVSKY</u>: Vampire. Ex-wife of Ethan Schaal. Caught in the half-dream.
+* <u>ORTEGA</u>: see Tomas.
 * <u>PANCAKES</u>: last name of Bob, Eliza.
 * <u>PATRA</u>: Mundane. Servant to Trente Gagarin.
 * <u>PEIYUN TANG</u>: deceased Magic-user. Slain by Vanessa.
 * <u>PEGGY HILL</u>: deceased Mundane. Slain by Cedric re: a request from Myrtle Marscapone.
 * <u>PENELOPE ZHOU</u>: Vampire. Youngest of Zhou sisters when converted.
 * <u>PENNY</U>: nickname for Penelope.
+* <u>PERCIVAL WHITFORD</u>: Magic-user. Circle of Friends. Went missing 1053. First mentioned in PIDGE 009: Orion.
 * <u>PERKINS</u>: see Friday.
 * <u>PLATTER</u>: see Luanne.
 * <u>PLEASANT</u>: last name of Angela, Lilith.
@@ -121,6 +161,7 @@
 * <u>RATDEATH</u>: Cedric's pistol.
 * <u>RICHARD</u>: Mundane.
 * <u>RINI</u> (Trente Gagarin): nickname given by old followers.
+* <u>ROHAN, DE</u>: see Gabrielle.
 * <u>ROSENBERG</u>: see Sierra.
 * <u>ROXANNE SCHWARTZ</u>: Vampire. Converted by Straud in 2019. A college dropout with a lot on her mind.
 * <u>ROY O'SHAUGHNESSY</u>: secret identity.
@@ -130,29 +171,47 @@
 * <u>SEPAL</u>: last name of Agnes, Cordelia.
 * <u>SERGEANT BOBBIE</u>: Mundane, formerly Bobbie Cummings. Vampiricly slain by Mandarc, Perkins, left as a Mundane. Still loyal to McCoy.
 * <u>SEVEN OF NINE</u>: also Seven Zhou. Vampire. Intent to learn more of her new-found kind.
+* <u>SHADOWSPEAKER</u>: nickname for V. Straud.
 * <u>SIERRA ROSENBERG</u>: Vampire. Assistant to Caleb Vatore and his orchard.
+* <u>SILVER TONGUE</u>: specifically 'He of the Silver Tongue'. nickname for V. Straud.
 * <u>SILVERSWEATER</u>: see Simeon.
 * <u>SIMEON SILVERSWEATER</u>: deceased Magic-user.
 * <u>SKINNER</u>: see Emmitt.
 * <u>SKITTLES</u>: Kevin's cat.
+* <u>SKOLL</u>: Lila's dog.
 * <u>SLIM</u>: nickname for Avaelle used by McCoy.
+* <u>STEPHANIE</u>: acquaintance of Davian Hughes. First appeared in PIDGE 001: Anniversary.
+* <u>STEPHEN</u>: acquaintance of Chiasa Chinoko. First appeared in PIDGE 003: As Thou Wilt.
 * <u>STRAUD</u>: see Vladislaus.
 * <u>SUMMER HOLIDAY</u>: Mundane. Lives in the most normal part of the Magicademy.
 * <u>SVETLANA OBOROVSKY</u>: Vampire. Struggled with being caught in the half-Dream following the birth of her children.
+* <u>SYLVIA</u>: Vampire. Camarilla 'Prince'. First mentioned in PIDGE 007: Extra Extra.
+* <u>TALEB</u>: see Hassan.
 * <u>TANG</u>: last name of Zhangwei, Vanessa, Peiyun.
 * <u>TATANYA OBOROVSKY</u>: Magic-user. Lover of Charlotte. Talented magus.
 * <u>TEMPERANCE</u>: Spectre.
+* <u>THUNDERBIRD</u>: Askuwheteau's guide. First appeared in PIDGE 010: Tantamount.
+* <u>TOMAS ORTEGA</u>: Ventrue Vampire. Camarilla Prince. First appeared in PIDGE 011: Zenith I.
 * <u>TOONCES</u>: Cedric's cat. Recently had two kittens.
 * <u>TRENTE GAGARIN</u>: Vampire. Old rival to Vladislaus Straud.
+* <u>TYLER MORRISON</u>: Magic-user. Senior member of the Council of the Order of Hermes. First appeared in PIDGE 006: Esteemed.
 * <u>TZU PRANO</u>: Magic-user. 
-* <u>VATORE</u>: last name of Caleb, Lilith, and their father, the as-of-yet unnamed Elder Vatore.
+* <u>VAN HELSING</u>: Magic-user. Larry's therapist.
+* <u>VANDY BANDERSNATCH</u>: Bartender at B.V. First appeared in PIDGE 011: Zenith I.
 * <u>VANESSA TANG</u>: Vampire. Bloodthirsty and ruthless, she has little love for her former family and friends.
+* <u>VATORE</u>: last name of Caleb, Lilith, and their father, the as-of-yet unnamed Elder Vatore.
+* <u>VERONICA</u>: acquaintance of Davian Hughes. First appeared in PIDGE 001: Anniversary.
 * <u>VINCENT MARSCAPONE</u>: Vampire. Ancient, Italian, friend to many a Vampire and Magic-user alike.
 * <u>VLADISLAUS STRAUD</u>: Vampire. A very aged man who, against his better judgement, has taken it upon himself to help and advise those he calls friends.
 * <u>WARLOCK</u>: used by Myrtle to refer to Kevin.
 * <u>WEATHERSPOON</u>: see Maurice.
 * <u>WENDY McCOY</u>: suspected Mundane. Possibly a flesh golem, clone; does she have a soul?
+* <u>WESLEY</u>: acquaintance of Chiasa Chinoko. First appeared in PIDGE 003: As Thou Wilt.
+* <u>WHACK JACK</u>: Potence Vampire AKA Dr. Mundo. First appeared in PIDGE 008: Tacky.
 * <u>WHITE WITCH</u>: nickname for Myrtle earned during the Great War.
+* <u>WHITFORD</u>: see Percival.
+* <u>YANÚLA</u>: see Gwydion.
+* <u>YEATS</u>: see Alice.
 * <u>YUKI BEHR</u>: Mundane.
 * <u>ZHANGWEI TANG</u>: Magic-user. Recently dealt with his sister and mother going missing, suspected deceased.
 * <u>ZHOU</u>: last name of Dexter, Alyson, Seven, Penelope.
