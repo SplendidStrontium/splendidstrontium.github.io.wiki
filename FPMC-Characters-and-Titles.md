@@ -9,7 +9,8 @@
 * <u>ANCIENT ONE</u>: possibly Vladislaus Straud.
 * <u>ANGELA PLEASANT</u>: Mundane. Ex-girlfriend of Kevin Marscapone, now courting the magic-user Zhangwei Tang.
 * <u>ASKUWHETEAU</u>: Shifter. Follower of the Thunderbird. First appeared in PIDGE 004: Prophecy.
-* <u>AVAEL</u>: The bot formerly known as Avaelle Easton, a cybernetic Vampress. Currently lives with Cedric in the Marscapone Auxiliary Apts.
+* <u>AUTUMN FORTE</u>: assistant to Trelaine. Mundane. First appeared in KEVIN 001: Trick.
+* <u>AVAEL</u>: The bot formerly known as Avaelle Easton, a cybernetic Vampress. Currently lives with Cedric in the Marscapone Auxiliary Apts. First appeared in AVAEL 001: Eleven
 * <u>AVAELLE EASTON</u>: former name of AVAEL, currently used by McCoy's not-so-magic accomplice.
 * <u>BAGLEY</u>: see Camron.
 * <u>BAIRD</u>: see Áine.
@@ -22,8 +23,8 @@
 * <u>BOB PANCAKES</u>: Mundane. Has starred in a number of small commercials and TV spots. Lives in Astoria near the Magicademy.
 * <u>BOBBIE CUMMINGS</u>: former Vampire. see Sergeant Bobbie.
 * <u>BOBBY HILL</u>: Mundane. Cousin to Luanne Platter.
-* <u>BRONALD WEASLIE</u>: Magic-user.
-* <u>BRONALD WEASLIE, GREAT-UNCLE</u>: Vampire.
+* <u>BRONALD WEASLIE, LESSER</u>: Magic-user.
+* <u>BRONALD WEASLIE, GREAT-UNCLE</u>: Vampire. First appeared in AVAEL 001: Eleven.
 * <u>BUTTERCUP</u>: nickname for Avaelle used by McCoy.
 * <u>CALEB VATORE</u>: Vampire. Younger brother to Lilith Vatore, the heir-apparent to the Vatore fortune and fame.
 * <u>CAMPBELL</u>: see Ivette.
@@ -31,7 +32,7 @@
 * <u>CANDY BEHR</u>: suspected Mundane.
 * <u>CAPTAIN</u>: esp. "the old Captain", nickname used by Quarq, Lilith for Vladislaus Straud. 
 * <u>CASSANDRA GOTH</u>: Mundane. Eldest sibling of the Goth children, now lives in her maternal grandmother's home, Galantome, in Steinway.
-* <u>CEDRIC</u>: A Vampire completely immune to the damaging effects of the Sun.
+* <u>CEDRIC</u>: A Vampire completely immune to the damaging effects of the Sun. First appeared in CEDRIC 000: Consent.
 * <u>CHAIRPERSON</u>: title of the head of the NSR.
 * <u>CHARLOTTE DEADEYE</U>: Vampire. Sister and supposed brains of the Iroquois outfit with her brother, Jude.
 * <u>CHARM</u>: last name of Gemma, Darrel, Minerva.
@@ -102,11 +103,11 @@
 * <u>JUDE OF IROQUOIS</u>: Vampire. Merry and outgoing half of the Iroquois siblings with Charlotte.
 * <u>JUNIOR</u> (Trente Gagarin): nickname given by her mother.
 * <u>KEALOHA</u>: see Makoa.
-* <u>KEVIN MARSCAPONE</u>: Magic-user, former Vampire. Took the Cure in 2019 and trying to live a life parallel to that in which he grew up.
+* <u>KEVIN MARSCAPONE</u>: Magic-user, former Vampire. Took the Cure in 2019 and trying to live a life parallel to that in which he grew up. First appeared in KEVIN 001: Trick.
 * <u>KIX</u>: Kevin's cat.
 * <u>LANDGRAAB</u>: last name of Geoffrey, Nancy, Malcolm.
 * <u>LARRY POTTER</u>: Magic-user. Largely employed as a ghostbuster.
-* <u>LENARD McCOY</u>: Vampire. Old rival of Vladislaus Straud.
+* <u>LENARD TRELAINE</u>: Vampire. Old rival of Vladislaus Straud. First appeared in AVAEL 002: Tatters.
 * <u>LILA BLACK</u>: Magic-user. Apprentice to Davian. First appeared in PIDGE 009: Orion.
 * <u>LILITH PLEASANT</u>: Mundane. Dedicated follower of Trente and the N.S.R.
 * <u>LILITH VATORE</u>: Vampire. Lover of Quarq aiming to learn how to seduce mortals.
@@ -121,7 +122,7 @@
 * <u>MARTEL</u>: see Mikael.
 * <u>MATILDA</u>: bartender at the B.V. First appeared PIDGE 002: Instinct.
 * <u>MATRON</u>: nickname for Myrtle used esp. by allies of Straud.
-* <u>MAURICE WEATHERSPOON</u>: Magic-user. Often a private operative.
+* <u>MAURICE WEATHERSPOON</u>: Magic-user. Often a private operative. First appeared in AVAEL 001: Eleven.
 * <u>McCOY</u>: see Lenard, also Wendy.
 * <u>MEIFENG</u>: former name of Vanessa.
 * <u>MIKAEL MARTEL</u>: Magic-user. First appeared in PIDGE 008: Tacky.
@@ -134,7 +135,7 @@
 * <u>MORGYN EMBER</u>: deceased Magic-user.
 * <u>MORRISON</u>: see Tyler.
 * <u>MORTIMER GOTH</u>: deceased Vampire.
-* <u>MYRTLE MARSCAPONE</u>: Magic-user. Founded the Marscapone School of Magic and took in a number of orphans without any other way to learn to practice magic.
+* <u>MYRTLE MARSCAPONE</u>: Magic-user. Founded the Marscapone School of Magic and took in a number of orphans without any other way to learn to practice magic. First appeared in MYRTLE 001: Humidity.
 * <u>NANCY LANDGRAAB</u>: Mundane.
 * <u>NIXKAMICH</u>: Grandfather. Nickname for V. Straud from Askuwheteau.
 * <u>NOAH COOPER</u>: see Whack Jack.
@@ -155,7 +156,7 @@
 * <u>POTTER</u>: see Larry.
 * <u>PRINCE OF ELYSION</u> (Vincent Marscapone): Claimed demi-God status of the ancient Vampire.
 * <u>PROFESSOR</u> (Vladislaus Straud): Used especially by friends of his converts and the Magicademy.
-* <u>QUARQ</u>: Vampire.
+* <u>QUARQ</u>: Vampire. First appeared in STRAUD 005: An Old Chum.
 * <u>R</u>: possibly Bronald. Magic-user.
 * <u>RAJ RASOYA</u>: Vampire. Chef and layabout. Charlotte's progeny.
 * <u>RATDEATH</u>: Cedric's pistol.
@@ -167,7 +168,7 @@
 * <u>ROY O'SHAUGHNESSY</u>: secret identity.
 * <u>SCHAAL</U>: see Ethan.
 * <u>SCHWARTZ</u>: see Roxanne.
-* <u>SEBASTIAN ERIKSSON</u>: Vampire. Very old Vampire, converted by Straud early 1700s. Attained status as a chieftain in Sulani.
+* <u>SEBASTIAN ERIKSSON</u>: Vampire. Very old Vampire, converted by Straud early 1700s. Attained status as a chieftain in Sulani. First appeared in STRAUD 001: Flower Power.
 * <u>SEPAL</u>: last name of Agnes, Cordelia.
 * <u>SERGEANT BOBBIE</u>: Mundane, formerly Bobbie Cummings. Vampiricly slain by Mandarc, Perkins, left as a Mundane. Still loyal to McCoy.
 * <u>SEVEN OF NINE</u>: also Seven Zhou. Vampire. Intent to learn more of her new-found kind.
@@ -193,6 +194,7 @@
 * <u>THUNDERBIRD</u>: Askuwheteau's guide. First appeared in PIDGE 010: Tantamount.
 * <u>TOMAS ORTEGA</u>: Ventrue Vampire. Camarilla Prince. First appeared in PIDGE 011: Zenith I.
 * <u>TOONCES</u>: Cedric's cat. Recently had two kittens.
+* <u>TRELAINE</u>: see Lenard.
 * <u>TRENTE GAGARIN</u>: Vampire. Old rival to Vladislaus Straud.
 * <u>TYLER MORRISON</u>: Magic-user. Senior member of the Council of the Order of Hermes. First appeared in PIDGE 006: Esteemed.
 * <u>TZU PRANO</u>: Magic-user. 
@@ -201,7 +203,7 @@
 * <u>VANESSA TANG</u>: Vampire. Bloodthirsty and ruthless, she has little love for her former family and friends.
 * <u>VATORE</u>: last name of Caleb, Lilith, and their father, the as-of-yet unnamed Elder Vatore.
 * <u>VERONICA</u>: acquaintance of Davian Hughes. First appeared in PIDGE 001: Anniversary.
-* <u>VINCENT MARSCAPONE</u>: Vampire. Ancient, Italian, friend to many a Vampire and Magic-user alike.
+* <u>VINCENT MARSCAPONE</u>: Vampire. Ancient, Italian, friend to many a Vampire and Magic-user alike. First appeared in MYRTLE 003: Ragamuffin.
 * <u>VLADISLAUS STRAUD</u>: Vampire. A very aged man who, against his better judgement, has taken it upon himself to help and advise those he calls friends.
 * <u>WARLOCK</u>: used by Myrtle to refer to Kevin.
 * <u>WEATHERSPOON</u>: see Maurice.
