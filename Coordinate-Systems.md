@@ -1,1 +1,0 @@
-A discussion of relevant spatial coordinate systems.
